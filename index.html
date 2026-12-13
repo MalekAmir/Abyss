@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Malek Amir">
+  <meta name="copyright" content="© 2026 Malek Amir">
+  <title>Abyss: dive to the deepest point on Earth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Unbounded:wght@300;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <div id="torch" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a href="#top" class="brand">Abyss</a>
+    <p>Found <strong id="found">0</strong> of <span id="total">5</span></p>
+  </header>
+
+  <aside class="gauge" aria-label="Current depth">
+    <div class="track"><div id="fill"></div></div>
+    <p><span id="depth">0</span> m</p>
+  </aside>
+
+  <main id="top">
+    <section class="hero" data-depth="0">
+      <h1>How deep can you go?</h1>
+      <p>Scroll to dive 10,935 metres. Five animals are hiding on the way down. Tap each light to find them.</p>
+      <a class="btn" href="#zones">Start the dive</a>
+    </section>
+    <div id="zones"></div>
+    <section class="end" data-depth="10935">
+      <h2>You reached the bottom</h2>
+      <p id="result" aria-live="polite"></p>
+      <a class="btn" href="#top">Return to the surface</a>
+      <footer><small>© 2026 Malek Amir. All rights reserved.<br>Published by Malek Amir.</small></footer>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/ocean.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
